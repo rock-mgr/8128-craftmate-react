@@ -1,0 +1,33 @@
+:root { font-family: Arial, sans-serif; color: #263b32; background: #f7f7f0; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, select { font: inherit; }
+.site-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 5vw; background: #fff; border-bottom: 1px solid #e5e3da; }
+.brand { color: #263b32; font-weight: 700; font-size: 1.3rem; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+nav a { color: #41574d; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.page { width: min(1100px, 90vw); margin: 2.5rem auto; }
+h1 { font-family: Georgia, serif; font-size: clamp(2rem, 5vw, 3.4rem); margin: .3rem 0 1rem; }
+.eyebrow { color: #9b7656; font-size: .8rem; letter-spacing: .16em; font-weight: 700; }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 2rem; }
+.product-card, .planner-card, .cart-item { background: white; border: 1px solid #e4e0d6; border-radius: 14px; overflow: hidden; }
+.product-card img { display: block; width: 100%; height: 190px; object-fit: cover; }
+.product-copy { padding: 1rem; }
+.product-copy h2, .cart-item h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.product-copy p, .cart-item p { color: #72766f; line-height: 1.5; }
+button { border: 0; border-radius: 999px; padding: .65rem 1rem; background: #315d49; color: white; cursor: pointer; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+.product-copy button { display: block; margin-top: .8rem; }
+.planner-card { max-width: 700px; padding: 1.5rem; }
+form { display: grid; gap: .55rem; margin-top: 1rem; }
+input, select { width: 100%; padding: .7rem; border: 1px solid #cfcfc7; border-radius: 8px; background: #fff; }
+form button { justify-self: start; margin-top: .6rem; }
+.plan-result { margin-top: 1.5rem; padding: 1rem; border-radius: 10px; background: #f2f3e9; }
+.cart-list { display: grid; gap: .75rem; margin-top: 1.5rem; }
+.cart-item { display: grid; grid-template-columns: 1fr 120px 100px auto; align-items: center; gap: 1rem; padding: 1rem; }
+.cart-item label { font-size: .85rem; }
+.cart-item input { margin-top: .3rem; }
+.remove-button { background: #8b4b43; }
+.cart-total { text-align: right; font-size: 1.2rem; margin-top: 1.5rem; }
+@media (max-width: 640px) { .site-header { align-items: flex-start; flex-direction: column; } .cart-item { grid-template-columns: 1fr 100px; } }
